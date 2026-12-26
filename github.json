@@ -1,0 +1,30 @@
+{
+  "fetched_at": "2026-12-26T05:43:43Z",
+  "github": {
+    "stars": 4,
+    "commit": {
+      "repo": "minecraft-wake-on-demand",
+      "branch": "main",
+      "sha": "399023e",
+      "pushed": "2026-12-23T21:53:38Z",
+      "language": "C#",
+      "repo_stars": 0,
+      "issues": 0,
+      "message": "docs: add changelog for 1.0.1",
+      "added": 25,
+      "removed": 0,
+      "files": 1,
+      "names": [
+        "CHANGELOG.md"
+      ],
+      "pushed_commits": 12,
+      "push_added": 936,
+      "push_removed": 65
+    },
+    "release": {
+      "repo": "minecraft-wake-on-demand",
+      "tag": "v1.0.1",
+      "published_at": "2026-12-23T22:15:26Z"
+    }
+  }
+}
